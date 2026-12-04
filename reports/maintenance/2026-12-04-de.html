@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urofragen · Repository-Prüfung · 04.12.2026 · Urofragen</title><meta name="description" content="Studien, Updates und Verbesserungen für Urofragen. Vollständige Berichte in drei Sprachen, mit Quellen und Evidenzgrenzen.">
+<link rel="stylesheet" href="../../assets/reports.css"><link rel="alternate" hreflang="es" href="2026-12-04-es.html">
+<link rel="alternate" hreflang="en" href="2026-12-04.html">
+<link rel="alternate" hreflang="de" href="2026-12-04-de.html"></head>
+<body><a class="skip" href="#content">Zum Inhalt</a><div class="wrap">
+<header class="masthead"><a class="brand" href="../../index.html">Urofragen</a>
+<nav class="languages" aria-label="Berichtssprache"><a lang="es" hreflang="es" href="2026-12-04-es.html">Español</a> <a lang="en" hreflang="en" href="2026-12-04.html">English</a> <a lang="de" hreflang="de" href="2026-12-04-de.html" aria-current="page">Deutsch</a></nav></header>
+<nav class="breadcrumbs"><a href="../../index.html">← Zurück zu den Fragen</a><a href="../../reports-de.html">Alle Berichte</a></nav>
+<main id="content"><p class="eyebrow">Prüfung und Verbesserungen · <time datetime="2026-12-04">2026-12-04</time></p>
+<article class="report"><h1 id="urofragen-repository-prüfung-04122026">Urofragen · Repository-Prüfung · 04.12.2026</h1>
+<p>[Sicher] Für die Frage zur unkomplizierten vesikovaginalen Fistel fehlt die Grundlage für einen obligatorischen Interpositionslappen. Auch bei der Biopsieentscheidung für eine PI-RADS-3-Läsion präzisiert die EAU das Vorgehen. Beide Befunde betreffen den Hauptfragenbestand.</p>
+<p><strong>P2 · Note 1, sehr relevant · UF-20261204-01.</strong> <code>uro-rek-00004</code> v1 in <code>data/fragen/rekonstruktion.json</code> behauptet, die Fistel rezidiviere ohne Gewebeinterposition. Das kann die Operationsberatung verfälschen. EAU 2026, Female LUTS 4.8.4.a.2.b und 4.8.4.d: Ein Nutzen der routinemäßigen Interposition ist bei unkomplizierten Fisteln ungesichert. Die Empfehlung für strahlenbedingte Fisteln ist schwach. Im kleinen randomisierten Vergleich wurden vaginal 27/29 mit und 27/28 ohne Lappen verschlossen. Die begrenzte Stichprobe erlaubt keine Gleichwertigkeitsaussage. Eine getrennte Reparatur präzisiert Gewebequalität, Zugänglichkeit und Indikation in allen Sprachen, v2 mit offener Fachprüfung. <code>uro-ope-00017</code> behandelt die intraoperative Rektumläsion; die Ähnlichkeitswarnung für beide Fragen belegt keine Dublette.</p>
+<p><strong>P2 · Note 1, sehr relevant · UF-20261204-02.</strong> <code>uro-pca-00005</code> v1 in <code>data/fragen/prostatakarzinom.json</code> war auf Deutsch freigegeben. Die markierte Biopsie bei PSA-Dichte 0,21 und PI-RADS 3 ist plausibel; die Begründung erklärt systematische Stanzen generell für notwendig. Die EAU 2026, 5.5.8, sieht bei Dichte unter 0,10 und fehlender Familienanamnese bei sehr niedrigem Verdacht PSA-Kontrollen vor. Sonst gezielte Biopsie mit periläsionalen Proben erwägen. Beide Aussagen haben schwache Empfehlungsstärke. Die Dichte von 0,15 war eine Gruppengrenze der neuen Kohortenanalyse. Der Unterschied verändert, welche Proben Lernende anfordern. Korrektur in separater Bearbeitung, unabhängige Prüfung der neuen Inhaltsversion erforderlich.</p>
+<p><a href="https://uroweb.org/guidelines/non-neurogenic-female-luts/chapter/disease-management">EAU Female LUTS 4.8.4</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6739083/">Singh et al. 2019</a> · <a href="https://uroweb.org/guidelines/prostate-cancer/chapter/diagnostic-evaluation">EAU Prostate Cancer 5.5.8</a> · <a href="https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/diagnostic-evaluation">EAU Male LUTS 4.12</a> · <a href="https://uroweb.org/guidelines/non-neurogenic-female-luts/chapter/diagnosis">EAU Female LUTS 3.6</a></p>
+<p>[Sicher] Der Wartungsvergleich reicht vom Cursor des 17.10. bis zum Quellstand vom 27.10. (SHA im Diff). Vor den heutigen Korrekturen waren alle sieben Branch-Heads in main enthalten; keine offenen PRs einschließlich Drafts. Geprüft wurden die tatsächlichen Änderungen an Import-Rollback, inhaltsgebundener Freigabe, 19 Messkurvenfragen, Build und Prüfansicht, Lern-/CME-Anzeige und Berichtsaufbau. Die fünf Merges #3–7 sind enthalten; #3 behebt den früheren Rollback-Befund. Eine AGENTS.md fehlt. <code>quality.py</code> blieb im Diff unverändert. 281 aktive Fragen, 10 Entwürfe, 50 gesonderte CME-Übungen und 51 gültige Freigaben ausschließlich Deutsch. Der bestehende P3-Befund UF-20261017-02 (Note 2, direkte Nachprüfbarkeit) bleibt offen: 204 von 291 Fragen ohne direkten Quellenlink; bibliografische Referenzen können vorliegen.</p>
+<p>Rotierende Stichprobe: <code>uro-udy-00001</code> v2, BOOI 64 und BCI 127 stimmen mit Schlüssel A überein; <code>uro-udy-00014</code> v1, Schlüssel A: Leak-Point-Druck nicht zur Schweregradeinteilung, starke Empfehlung. Der Studienbericht wurde auf die tatsächlich gelesenen Fälle abgebildet: VOLGA liefert keinen Vergleich gegen EV/Pembrolizumab (<code>uro-mib-00001</code> v1); <code>uro-mib-00004</code> v1 fragt explizit September 2026 ab. Der nachbehandelte RCC der neuen Studie unterscheidet sich von der Erstlinie in <code>uro-rcc-00002</code> v3. Die Beobachtung zum Urinvolumen begründet keine neue Thiazidgrenze in <code>uro-lit-00003</code> v3. Infekt vor Tumordiagnose beantwortet nicht die BCG-Frage bei symptomatischem Infekt in <code>uro-nmi-00005</code> v2. Keine fachärztliche Vollprüfung aller Distraktoren, keine neue Freigabe.</p>
+<p><a href="https://github.com/Usubillaga/Urofragen/compare/ab77373d3c6d02d1acbff9c2d39b2bea6f4e6b6f...6c9efc74b43141f8b8acf79a5d317c53840bdb63">Diff</a> · <a href="https://github.com/Usubillaga/Urofragen/actions/runs/40578387371/job/122450874097">CI</a> · <a href="https://github.com/Usubillaga/Urofragen/blob/6c9efc74b43141f8b8acf79a5d317c53840bdb63/.github/workflows/pruefung.yml">Workflow</a> · <a href="https://github.com/Usubillaga/Urofragen/pull/3">PR 3</a> · <a href="../research/2026-12-04-de.html">2026-12-04</a></p>
+<p>[Sicher] Lokale Prüfungen am Quell-SHA; alle aufgeführten Befehle bestanden. Die Browsertests liefen mit echtem Chromium 143.0.7499.0, nach anfänglichem HTTP 403 beim Playwright-Download. Der separate GitHub-CI-Lauf bestätigt den Browserschritt am selben SHA.</p>
+<pre><code class="language-text">python -X utf8 tools/check_generated.py                 11/11
+python -X utf8 review/verify_reports.py                 5/5
+python -X utf8 tools/build_reports.py                   9 HTML
+python -X utf8 review/verify_update.py                 12/12
+python -X utf8 review/verify_cme.py                     3/3
+python -X utf8 review/verify_cme_languages.py           3/3
+python -X utf8 review/check_release.py                  8/8 + 5/5 + UI
+node review/test_cme.cjs                               OK
+CME_BROWSER_CHANNEL=&#x27;&#x27; node review/test_cme_browser.cjs            OK
+CME_BROWSER_CHANNEL=&#x27;&#x27; node review/test_cme_languages_browser.cjs  OK
+CME_BROWSER_CHANNEL=&#x27;&#x27; node review/test_reports_browser.cjs        OK
+CME_BROWSER_CHANNEL=&#x27;&#x27; node review/test_urodynamik_browser.cjs     OK</code></pre>
+<h2 id="monitoring_state">monitoring_state</h2>
+<pre><code class="language-json">{
+  &quot;version&quot;: 1,
+  &quot;checked_at&quot;: &quot;2026-12-04T11:09:00+01:00&quot;,
+  &quot;default_branch&quot;: &quot;main&quot;,
+  &quot;checked_default_sha&quot;: &quot;6c9efc74b43141f8b8acf79a5d317c53840bdb63&quot;,
+  &quot;branch_heads&quot;: {
+    &quot;claude/loving-tesla-3l2yyg&quot;: &quot;ba8c1765a6de013133ff0cdd39b011105d9f5b64&quot;,
+    &quot;feat/native-weekly-report-pages-20261017&quot;: &quot;33ef4b88f9e05c0d3982f2b6108b1427073ad789&quot;,
+    &quot;feat/urodynamik-20261020&quot;: &quot;fa8c6efe21bf5561d4e19359c71f2381e8fca9a2&quot;,
+    &quot;feat/urodynamik-kurven-20261027&quot;: &quot;94005605e6104a6c2a82dbe4c6ce0164748cc02b&quot;,
+    &quot;feat/weekly-report-residency-backports-20261017&quot;: &quot;5046e099690d47ca812bfb67a89bf53d85ad51d7&quot;,
+    &quot;fix/import-rollback-all-generated&quot;: &quot;775feb510b0c20c346499ae64d7509db740c908a&quot;,
+    &quot;main&quot;: &quot;6c9efc74b43141f8b8acf79a5d317c53840bdb63&quot;
+  },
+  &quot;pr_heads&quot;: {},
+  &quot;initial_review_completed&quot;: true,
+  &quot;reported_findings&quot;: [
+    {
+      &quot;id&quot;: &quot;UF-20261017-01&quot;,
+      &quot;priority&quot;: &quot;P2&quot;,
+      &quot;path&quot;: &quot;tools/import_blocks.py:main&quot;,
+      &quot;cause&quot;: &quot;Rollback sicherte nur Hauptseiten, obwohl Build auch CME-Ausgaben erzeugt.&quot;,
+      &quot;status&quot;: &quot;merged_and_rollback_test_passed&quot;,
+      &quot;pr_url&quot;: &quot;https://github.com/Usubillaga/Urofragen/pull/3&quot;,
+      &quot;patch_id&quot;: &quot;1f4a6c00cc0181ef3f8d63cba8a900bca74c03b3&quot;,
+      &quot;head_sha&quot;: &quot;775feb510b0c20c346499ae64d7509db740c908a&quot;,
+      &quot;relevance_grade&quot;: 1,
+      &quot;relevance_reason&quot;: &quot;Ein vollständiges Rollback verhindert inkonsistente Lernausgaben nach einem fehlgeschlagenen Import.&quot;
+    },
+    {
+      &quot;id&quot;: &quot;UF-20261017-02&quot;,
+      &quot;priority&quot;: &quot;P3&quot;,
+      &quot;path&quot;: &quot;data/fragen/*.json:sources&quot;,
+      &quot;cause&quot;: &quot;204/291 ohne direktes sources[].url&quot;,
+      &quot;status&quot;: &quot;editorial_review_pending&quot;,
+      &quot;pr_url&quot;: null,
+      &quot;patch_id&quot;: null,
+      &quot;relevance_grade&quot;: 2,
+      &quot;relevance_reason&quot;: &quot;Direkte Quellenlinks ermöglichen die Überprüfung von Inhaltsversionen, ohne damit medizinische Fehler nachzuweisen.&quot;
+    },
+    {
+      &quot;id&quot;: &quot;UF-20261204-01&quot;,
+      &quot;priority&quot;: &quot;P2&quot;,
+      &quot;relevance_grade&quot;: 1,
+      &quot;relevance_reason&quot;: &quot;Unbelegte Pflicht zur Gewebeinterposition beeinflusst die Beratung.&quot;,
+      &quot;pr_url&quot;: null,
+      &quot;patch_id&quot;: &quot;61177186fe8d56973d9d6ed17ee9134b51d21355&quot;,
+      &quot;status&quot;: &quot;locally_tested&quot;
+    },
+    {
+      &quot;id&quot;: &quot;UF-20261204-02&quot;,
+      &quot;priority&quot;: &quot;P2&quot;,
+      &quot;relevance_grade&quot;: 1,
+      &quot;relevance_reason&quot;: &quot;Probenstrategie wirkt auf die Biopsieentscheidung. &quot;,
+      &quot;pr_url&quot;: null,
+      &quot;patch_id&quot;: null,
+      &quot;status&quot;: &quot;repair_in_progress&quot;
+    }
+  ],
+  &quot;medically_checked_ids&quot;: [
+    &quot;uro-rek-00004&quot;,
+    &quot;uro-udy-00001&quot;,
+    &quot;uro-udy-00014&quot;,
+    &quot;uro-pca-00005&quot;,
+    &quot;uro-mib-00001&quot;,
+    &quot;uro-mib-00004&quot;,
+    &quot;uro-rcc-00002&quot;,
+    &quot;uro-lit-00003&quot;,
+    &quot;uro-nmi-00005&quot;
+  ],
+  &quot;unresolved_gaps&quot;: [
+    &quot;Fachprüfung der vorgeschlagenen Änderungen offen; keine Vollprüfung aller Fragen und Sprachfassungen.&quot;,
+    &quot;Stichtag des fachlich-technischen Audits ist der Code-SHA; spätere Ausgaben-Commits sind getrennt.&quot;
+  ]
+}</code></pre></article></main><footer>Relevanz: 1 sehr relevant · 2 relevant · 3 etwas relevant · 4 wenig relevant. Relevanz und technische Tests ersetzen keine fachärztliche Freigabe.</footer></div></body></html>
