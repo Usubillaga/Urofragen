@@ -60,7 +60,7 @@ Die Ordner `data`, `tools`, `review`, `updates`, `translations` und `templates` 
 
 ## Weiterprüfen und Verlauf
 
-Im Prüfmodus den Filter **„Neu oder überarbeitet – prüfen“** wählen. Er enthält 83 neue/geänderte Fragen: 57 aus früheren Erweiterungen, sieben neue oder präzisierte Fassungen vom 17.10.2026 und die 19 Urodynamik-Fragen (zehn vom 20.10.2026 mit ergänzter Messkurve, neun neue vom 27.10.2026). Die anderen 51 deutschen Freigaben bleiben gültig. Englisch und Spanisch sind separat freizugeben.
+Im Prüfmodus den Filter **„Neu oder überarbeitet – prüfen“** wählen. Er enthält 84 neue/geänderte Fragen: 57 aus früheren Erweiterungen, sieben neue oder präzisierte Fassungen vom 17.10.2026 und die 19 Urodynamik-Fragen (zehn vom 20.10.2026 mit ergänzter Messkurve, neun neue vom 27.10.2026) sowie die am 04.12.2026 überarbeitete Frage zur vesikovaginalen Fistel. Die anderen 51 deutschen Freigaben bleiben gültig. Englisch und Spanisch sind separat freizugeben.
 
 Nach jeder Sitzung „Prüfungen als Datei sichern“ verwenden. Browserdaten sind nicht automatisch mit GitHub synchronisiert. Bei einem öffentlichen Repository sind die enthaltenen Prüfernamen und Kommentare öffentlich einsehbar.
 
