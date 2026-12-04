@@ -737,7 +737,7 @@
     },
     {
       "id": "uro-pca-00005",
-      "version": 1,
+      "version": 2,
       "status": "published",
       "taxonomy": {
         "subdomain": "Biopsieindikation",
@@ -770,33 +770,32 @@
         }
       ],
       "evidence": {
-        "level": "IB",
-        "certainty": "etabliert",
-        "flag": false
+        "level": "Für diese Empfehlung nicht separat ausgewiesen",
+        "certainty": "eingeschraenkt",
+        "flag": true
       },
       "sources": [
         {
-          "type": "studie",
-          "citation": "PRECISION, N Engl J Med 2018"
-        },
-        {
           "type": "leitlinie",
           "code": "EAU",
-          "title": "EAU Guidelines on Prostate Cancer",
-          "year": 2026
+          "title": "EAU Guidelines on Prostate Cancer, Diagnostic Evaluation",
+          "year": 2026,
+          "section": "5.5.8",
+          "url": "https://uroweb.org/guidelines/prostate-cancer/chapter/diagnostic-evaluation",
+          "accessed": "2026-12-04"
         }
       ],
       "review": {
         "author": "EK",
-        "reviewer": "Enrique Alberto Usubillaga Fonseca",
+        "reviewer": null,
         "created": "2026-09-07",
-        "last_reviewed": "2026-09-12",
+        "last_reviewed": null,
         "editorial_review": {
-          "date": "2026-09-12",
-          "method": "AI-assisted item-writing audit; explicit revisions linked in review/change-log.json",
-          "clinical_signoff": true
+          "date": "2026-12-04",
+          "method": "Source-based editorial revision of DE/EN/ES; independent clinical review pending.",
+          "clinical_signoff": false
         },
-        "clinical_review_status": "approved",
+        "clinical_review_status": "pending_independent_review",
         "imported_decisions": [
           {
             "question_id": "uro-pca-00005",
@@ -812,33 +811,42 @@
             "history": []
           }
         ],
-        "approval": {
-          "reviewer": "Enrique Alberto Usubillaga Fonseca",
-          "date": "2026-09-12",
-          "languages": [
-            "de"
-          ],
-          "question_version": 1,
-          "content_sha256": "b1925c5c9a13375aa1f24e3ac6c108c0bdd3e7a684027efd6591fcd91cd83ebb",
-          "scope": "Explicit human approval imported from review export"
+        "approval_history": [
+          {
+            "reviewer": "Enrique Alberto Usubillaga Fonseca",
+            "date": "2026-09-12",
+            "languages": [
+              "de"
+            ],
+            "question_version": 1,
+            "content_sha256": "b1925c5c9a13375aa1f24e3ac6c108c0bdd3e7a684027efd6591fcd91cd83ebb",
+            "scope": "Explicit human approval imported from review export"
+          }
+        ],
+        "review_note": "PI-RADS 3: Biopsieindikation und gezielte/periläsionale Probenahme nach EAU 2026, Abschnitt 5.5.8, präzisiert.",
+        "revision": {
+          "based_on_version": 1,
+          "date": "2026-12-04",
+          "reason": "PI-RADS 3: Biopsieindikation und gezielte/periläsionale Probenahme nach EAU 2026, Abschnitt 5.5.8, präzisiert.",
+          "requires_review": true
         }
       },
       "content": {
         "de": {
           "vignette": "63-jähriger Mann, PSA 6,4 ng/ml in zwei Kontrollen, unauffällige Tastuntersuchung, keine Vorbiopsie. Die mpMRT zeigt eine PI-RADS-3-Läsion in der peripheren Zone links. Das Prostatavolumen beträgt 30 ml, die PSA-Dichte damit rund 0,21 ng/ml pro Kubikzentimeter.",
-          "lead_in": "Wie ist zu entscheiden?",
+          "lead_in": "Welches Vorgehen sollte mit dem Patienten nach der EAU-Leitlinie 2026 besprochen werden?",
           "options": {
             "A": {
-              "text": "Keine Biopsie, da PI-RADS 3 als unauffällig gilt",
-              "rationale": "PI-RADS 3 bedeutet ausdrücklich unklar und nicht unauffällig. In dieser Kategorie schwankt der Anteil klinisch signifikanter Karzinome je nach Serie erheblich, weshalb ein zweiter Parameter zur Entscheidung herangezogen werden muss. Die PSA-Dichte ist dieser Parameter."
+              "text": "PSA-Verlaufskontrollen allein, da die Tastuntersuchung unauffällig ist.",
+              "rationale": "Der Tastbefund allein erklärt die MRT-Läsion nicht. Bei einer PSA-Dichte von 0,21 ng/ml/cm³ ist das Kriterium für einen sehr geringen klinischen Verdacht nicht erfüllt."
             },
             "B": {
-              "text": "Biopsie, weil die PSA-Dichte deutlich über 0,15 liegt",
-              "rationale": "Die PSA-Dichte korrigiert den PSA-Wert um das Drüsenvolumen und trennt gerade in der PI-RADS-3-Gruppe gut zwischen benigner Hyperplasie und Karzinom. Die systematischen Stanzen bleiben zusätzlich nötig, weil die MRT einen Teil der signifikanten Karzinome nicht darstellt. Die PSA-Dichte löst die unklare MRT-Kategorie in Richtung eines signifikanten Karzinoms auf. Entnommen werden gezielte Stanzen aus der Läsion plus systematische Stanzen, weil die MRT einen Teil der signifikanten Karzinome nicht darstellt."
+              "text": "Gezielte Biopsie mit periläsionalen Stanzen erwägen.",
+              "rationale": "Bei PI-RADS 3 wird die PSA-Dichte gemeinsam mit weiteren Risikofaktoren beurteilt. Hier sprechen der wiederholt erhöhte PSA-Wert und die hohe PSA-Dichte dafür, die Läsion und das unmittelbar angrenzende Gewebe zu beproben."
             },
             "C": {
-              "text": "Nur gezielte Stanzen ohne systematische Entnahme",
-              "rationale": "Der Verzicht auf die systematische Entnahme erhöht die Rate übersehener signifikanter Karzinome, insbesondere bei Erstbiopsie. Ein rein gezieltes Vorgehen wird derzeit bei Erstbiopsie nicht empfohlen."
+              "text": "Ausschließlich systematische Stanzen entnehmen und auf die gezielte Biopsie verzichten.",
+              "rationale": "Die MRT zeigt ein Ziel für die Biopsie. Eine ausschließlich systematische Entnahme bildet die empfohlene gezielte und periläsionale Probenahme nicht ab."
             },
             "D": {
               "text": "PSMA-PET/CT zur Klärung statt einer Biopsie",
@@ -846,26 +854,26 @@
             }
           },
           "explanation": {
-            "core": "Die MRT hat die Biopsieindikation von einer reinen PSA-Entscheidung zu einer zweidimensionalen gemacht. PI-RADS 4 und 5 führen praktisch immer zur Biopsie, PI-RADS 1 und 2 erlauben bei niedriger PSA-Dichte den Verzicht nach gemeinsamer Entscheidung. Die eigentliche Prüfungsfrage liegt bei PI-RADS 3: Hier entscheidet die PSA-Dichte, mit einem gebräuchlichen Schwellenwert um 0,15, und bei Grenzfällen der Patientenwunsch.",
-            "teaching_point": "PI-RADS 3 ist keine Diagnose, sondern eine Aufforderung, die PSA-Dichte auszurechnen."
+            "core": "PI-RADS 3 ist ein unklarer MRT-Befund. Bei einer PSA-Dichte unter 0,10 ng/ml/cm³ und fehlender familiärer Belastung kann bei sehr geringem Verdacht auf eine Biopsie verzichtet und der PSA-Verlauf kontrolliert werden. Andernfalls sollen eine gezielte Biopsie der Läsion und zusätzliche Proben aus ihrem unmittelbaren Umfeld erwogen werden. Die EAU bewertet diese Empfehlung als schwach.",
+            "teaching_point": "Bei PI-RADS 3 bestimmen PSA-Dichte und Familienanamnese mit, wann eine Biopsie oder eine PSA-Kontrolle sinnvoll ist."
           },
-          "flag_note": null
+          "flag_note": "Die EAU bewertet die Empfehlung zur Probenentnahme in dieser Konstellation als schwach."
         },
         "en": {
           "vignette": "63-year-old man, PSA 6.4 ng/ml on two occasions, normal digital examination, no previous biopsy. Multiparametric MRI shows a PI-RADS 3 lesion in the left peripheral zone. Prostate volume is 30 ml, giving a PSA density of roughly 0.21 ng/ml per cubic centimetre.",
-          "lead_in": "How should this be decided?",
+          "lead_in": "Which approach should be discussed with this patient according to the 2026 EAU guideline?",
           "options": {
             "A": {
-              "text": "No biopsy, since PI-RADS 3 counts as normal",
-              "rationale": "PI-RADS 3 explicitly means equivocal, not normal. The proportion of clinically significant cancers in this category varies considerably between series, so a second parameter must be brought into the decision. PSA density is that parameter."
+              "text": "Offer PSA monitoring alone because the digital rectal examination is normal.",
+              "rationale": "The examination alone does not explain the MRI finding. A PSA density of 0.21 ng/mL/cm³ does not meet the criterion for very low clinical suspicion."
             },
             "B": {
-              "text": "Biopsy, because PSA density is well above 0.15",
-              "rationale": "PSA density corrects the PSA for gland volume and discriminates well between benign hyperplasia and cancer precisely in the PI-RADS 3 group. Systematic cores remain necessary in addition, because MRI fails to depict a proportion of significant cancers. PSA density resolves the equivocal MRI category towards significant cancer. Targeted cores from the lesion plus systematic cores are taken, because MRI misses a proportion of significant cancers."
+              "text": "Consider targeted biopsy with perilesional cores.",
+              "rationale": "For PI-RADS 3, PSA density is interpreted alongside other risk factors. Here the repeated PSA elevation and high PSA density support sampling the lesion and the tissue immediately around it."
             },
             "C": {
-              "text": "Targeted cores only, omitting systematic sampling",
-              "rationale": "Omitting systematic sampling raises the rate of missed significant cancers, particularly at first biopsy. A purely targeted approach is currently not recommended for the first biopsy."
+              "text": "Take systematic cores alone and omit targeted biopsy.",
+              "rationale": "MRI identifies a biopsy target. Systematic cores alone do not provide the recommended targeted and perilesional sampling."
             },
             "D": {
               "text": "PSMA-PET/CT for clarification instead of biopsy",
@@ -873,26 +881,26 @@
             }
           },
           "explanation": {
-            "core": "MRI has turned the biopsy decision from a PSA-only judgement into a two-dimensional one. PI-RADS 4 and 5 practically always lead to biopsy; PI-RADS 1 and 2 with low PSA density permit omission after shared decision-making. The real examination question lies at PI-RADS 3: here PSA density decides, with a commonly used threshold around 0.15, and patient preference settles borderline cases.",
-            "teaching_point": "PI-RADS 3 is not a diagnosis but a prompt to calculate the PSA density."
+            "core": "PI-RADS 3 indicates an equivocal MRI finding. If clinical suspicion is very low, with PSA density below 0.10 ng/mL/cm³ and no family history, biopsy may be omitted and PSA monitoring offered. Otherwise, consider targeted biopsy of the lesion with additional sampling of the immediately surrounding tissue. The EAU rates this recommendation as weak.",
+            "teaching_point": "For PI-RADS 3, PSA density and family history help guide the choice between biopsy and PSA monitoring."
           },
-          "flag_note": null
+          "flag_note": "The EAU rates its sampling recommendation in this setting as weak."
         },
         "es": {
           "vignette": "Varón de 63 años, PSA 6,4 ng/ml en dos ocasiones, exploración digital normal, sin biopsia previa. La resonancia magnética multiparamétrica muestra una lesión PI-RADS 3 en la zona periférica izquierda. El volumen de la próstata es de 30 ml, lo que da una densidad de PSA de aproximadamente 0,21 ng/ml por centímetro cúbico.",
-          "lead_in": "¿Cómo debería decidirse esto?",
+          "lead_in": "Según la guía de la EAU de 2026, ¿qué opción debe comentarse con este paciente?",
           "options": {
             "A": {
-              "text": "Sin biopsia, ya que PI-RADS 3 cuenta como normal",
-              "rationale": "PI-RADS 3 significa explícitamente equívoco, no normal. La proporción de cánceres clínicamente significativos en esta categoría varía considerablemente entre series, por lo que se debe tener en cuenta un segundo parámetro a la hora de tomar la decisión. La densidad del PSA es ese parámetro."
+              "text": "Ofrecer solo controles del PSA porque el tacto rectal es normal.",
+              "rationale": "El tacto rectal por sí solo no explica el hallazgo en la resonancia. Una densidad de PSA de 0,21 ng/ml/cm³ no cumple el criterio de sospecha clínica muy baja."
             },
             "B": {
-              "text": "Biopsia, porque la densidad del PSA está muy por encima de 0,15",
-              "rationale": "La densidad del PSA corrige el PSA según el volumen de la glándula y discrimina bien entre hiperplasia benigna y cáncer precisamente en el grupo PI-RADS 3. Además, los cilindros sistemáticos siguen siendo necesarios, porque la resonancia magnética no logra representar una proporción de cánceres importantes. La densidad del PSA resuelve la categoría equívoca de la resonancia magnética hacia un cáncer significativo. Se toman cilindros dirigidos de la lesión más cilindros sistemáticos, porque la resonancia magnética pasa por alto una proporción de cánceres importantes."
+              "text": "Valorar biopsia dirigida con muestras perilesionales.",
+              "rationale": "En PI-RADS 3, la densidad de PSA se interpreta junto con otros factores de riesgo. En este caso, la elevación repetida del PSA y su alta densidad apoyan tomar muestras de la lesión y del tejido inmediatamente adyacente."
             },
             "C": {
-              "text": "Solo cilindros dirigidos, omitiendo el muestreo sistemático",
-              "rationale": "Omitir el muestreo sistemático aumenta la tasa de cánceres importantes que se pasan por alto, particularmente en la primera biopsia. Actualmente no se recomienda un enfoque puramente dirigido para la primera biopsia."
+              "text": "Tomar únicamente muestras sistemáticas y omitir la biopsia dirigida.",
+              "rationale": "La resonancia identifica una lesión diana. El muestreo exclusivamente sistemático no proporciona las muestras dirigidas y perilesionales que se recomienda valorar."
             },
             "D": {
               "text": "PSMA-PET/CT para clarificación en lugar de biopsia",
@@ -900,16 +908,21 @@
             }
           },
           "explanation": {
-            "core": "La resonancia magnética ha hecho que la decisión de realizar una biopsia pase de ser un juicio basado únicamente en el PSA a uno bidimensional. Los PI-RADS 4 y 5 prácticamente siempre conducen a una biopsia; Los PI-RADS 1 y 2 con baja densidad de PSA permiten la omisión después de una toma de decisiones compartida. La verdadera pregunta del examen reside en PI-RADS 3: aquí decide la densidad de PSA, con un umbral comúnmente utilizado alrededor de 0,15, y la preferencia del paciente resuelve los casos límite.",
-            "teaching_point": "PI-RADS 3 no es un diagnóstico sino un aviso para calcular la densidad del PSA."
+            "core": "PI-RADS 3 indica un hallazgo equívoco en la resonancia. Si la sospecha clínica es muy baja, con densidad de PSA inferior a 0,10 ng/ml/cm³ y sin antecedentes familiares, puede omitirse la biopsia y ofrecerse seguimiento del PSA. En los demás casos, se debe valorar la biopsia dirigida de la lesión con muestras adicionales del tejido adyacente. La EAU califica esta recomendación como débil.",
+            "teaching_point": "En PI-RADS 3, la densidad de PSA y los antecedentes familiares orientan la elección entre la biopsia y el seguimiento del PSA."
           },
-          "flag_note": null
+          "flag_note": "La EAU califica como débil su recomendación de muestreo en esta situación."
         }
       },
       "translation": {
         "es": {
-          "date": "2026-09-10",
-          "method": "machine-assisted with AI editorial corrections",
+          "date": "2026-12-04",
+          "method": "Source-based editorial revision of translated item.",
+          "clinical_signoff": false
+        },
+        "en": {
+          "date": "2026-12-04",
+          "method": "Source-based editorial revision of translated item.",
           "clinical_signoff": false
         }
       }
