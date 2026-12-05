@@ -454,7 +454,7 @@
     },
     {
       "id": "uro-rek-00004",
-      "version": 1,
+      "version": 2,
       "status": "published",
       "taxonomy": {
         "subdomain": "Harnfistel",
@@ -485,117 +485,139 @@
         }
       ],
       "evidence": {
-        "level": "IIB",
-        "certainty": "etabliert",
-        "flag": false
+        "level": "3 (EAU, tissue interposition)",
+        "certainty": "eingeschraenkt",
+        "flag": true
       },
       "sources": [
         {
           "type": "leitlinie",
-          "code": "EAU",
-          "title": "EAU Guidelines on Urological Trauma",
-          "year": 2026
+          "title": "EAU Guidelines on Non-neurogenic Female LUTS",
+          "year": 2026,
+          "section": "4.8.4.a.1, 4.8.4.a.2.b, 4.8.4.d",
+          "url": "https://uroweb.org/guidelines/non-neurogenic-female-luts/chapter/disease-management",
+          "accessed": "2026-12-04"
+        },
+        {
+          "type": "studie",
+          "title": "Prospective randomized comparison of repairing vesicovaginal fistula with or without the interposition flap",
+          "citation": "Singh V et al. Turk J Urol 2019;45:377–383. PMID 31509511.",
+          "year": 2019,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6739083/",
+          "accessed": "2026-12-04"
         }
       ],
       "review": {
         "author": "EK",
         "reviewer": null,
         "created": "2026-09-08",
-        "last_reviewed": "2026-09-08",
+        "last_reviewed": null,
         "editorial_review": {
-          "date": "2026-09-12",
-          "method": "AI-assisted item-writing audit; explicit revisions linked in review/change-log.json",
+          "date": "2026-12-04",
+          "method": "Source-based editorial revision of DE/EN/ES; independent clinical review pending.",
           "clinical_signoff": false
         },
-        "clinical_review_status": "pending_independent_review"
+        "clinical_review_status": "pending_independent_review",
+        "review_note": "Vesikovaginale Fistel: routinemäßige Interposition nicht belegt; Voraussetzungen der operativen Entscheidung und Quelle präzisiert.",
+        "revision": {
+          "based_on_version": 1,
+          "date": "2026-12-04",
+          "reason": "Vesikovaginale Fistel: routinemäßige Interposition nicht belegt; Voraussetzungen der operativen Entscheidung und Quelle präzisiert.",
+          "requires_review": true
+        }
       },
       "content": {
         "de": {
-          "vignette": "51-jährige Patientin mit ständigem Urinabgang aus der Scheide, drei Wochen nach abdominaler Hysterektomie wegen Myomen. Die Zystoskopie zeigt eine 6 mm große Fistel oberhalb des Trigonums, die Ureteren sind frei, keine Bestrahlung in der Anamnese.",
-          "lead_in": "Wie ist zu verfahren?",
+          "vignette": "Eine 51-jährige Frau verliert nach einer Hysterektomie Urin über die Scheide. Die 6 mm große vesikovaginale Fistel besteht trotz kontinuierlicher Blasenableitung fort. Die Ureteren sind frei, das Gewebe ist gut durchblutet und reizlos. Es gab weder eine Bestrahlung noch einen früheren Reparaturversuch. Die Patientin wünscht den Verschluss. Das erfahrene Team kann den Defekt vaginal gut erreichen und spannungsfrei nähen.",
+          "lead_in": "Wie sollte das Team die Patientin über die Gewebeinterposition beim geplanten vaginalen Verschluss beraten?",
           "options": {
             "A": {
-              "text": "Transvaginaler Verschluss mit Gewebeinterposition",
-              "rationale": "Kleine, nicht bestrahlte Fisteln nach Hysterektomie werden bevorzugt transvaginal versorgt. Ein Martius-Lappen oder anderes Gewebe zwischen den Nahtreihen senkt die Rezidivrate."
+              "text": "Ein primärer Verschluss ohne routinemäßige Lappeninterposition ist vertretbar.",
+              "rationale": "Beim gut erreichbaren Defekt mit vitalem Gewebe ist ein schichtweiser Verschluss möglich. Ein Vorteil durch den routinemäßigen Martius-Lappen ist für einfache Fisteln nicht belegt."
             },
             "B": {
-              "text": "Dauerkatheter für zwölf Monate als alleinige Therapie",
-              "rationale": "Sehr kleine, frische Fisteln können unter Ableitung verkleben, doch bei sechs Millimetern und drei Wochen Bestand ist damit nicht zu rechnen."
+              "text": "Ein Martius-Lappen ist schon wegen der vorausgegangenen Hysterektomie erforderlich.",
+              "rationale": "Die Hysterektomie erklärt die Entstehung der Fistel. Sie allein macht das Operationsgebiet nicht mit einem bestrahlten oder schlecht durchbluteten Gewebe vergleichbar."
             },
             "C": {
-              "text": "Sofortige Harnableitung mit Ileum-Conduit anlegen",
-              "rationale": "Eine dauerhafte Ableitung ist bei einer verschließbaren Fistel unverhältnismäßig und bleibt ausgedehnten Strahlenfisteln vorbehalten."
+              "text": "Für den Verschluss ist ein abdominaler Zugang mit Omentumlappen erforderlich.",
+              "rationale": "Ein hoher, vaginal unzugänglicher Defekt kann einen abdominalen Zugang erfordern. Die beschriebene Fistel ist vaginal gut erreichbar."
             },
             "D": {
-              "text": "Endoskopische Koagulation des Fistelgangs von innen",
-              "rationale": "Die Koagulation kommt allenfalls für Fisteln unter drei Millimetern infrage und hat eine niedrige Erfolgsrate."
+              "text": "Ein Verzicht auf einen Lappen ist nur bei einer erneuten Reparatur vertretbar.",
+              "rationale": "Bei einer Rezidivfistel oder schlechtem Gewebe kann eine Interposition gerade erwogen werden. Diese Risikokonstellation liegt hier nicht vor."
             }
           },
           "explanation": {
-            "core": "Beim Fistelverschluss entscheiden vier Punkte: Größe und Lage, Bestrahlung in der Vorgeschichte, Zustand des umgebenden Gewebes und die Wahl des Zugangs. Grundregel ist die spannungsfreie, mehrschichtige Naht mit gut durchblutetem Gewebe zwischen Blase und Scheide, damit nicht zwei Nahtreihen aufeinanderliegen. Bestrahlte Fisteln brauchen fast immer ein Interponat und werden nicht früh operiert.",
-            "teaching_point": "Zwischen Blase und Scheide gehört Gewebe, sonst entsteht die Fistel neu."
+            "core": "Die Wahl hängt von Zugänglichkeit, Gewebequalität und Vorbehandlung ab. Die EAU empfiehlt eine Interposition bei strahlenbedingter Fistel mit schwacher Empfehlungsstärke. Für unkomplizierte postoperative Fisteln gibt es keinen belegten routinemäßigen Vorteil.",
+            "teaching_point": "Bei unkomplizierter primärer Fistel entscheidet die Gewebequalität über die Interposition."
           },
-          "flag_note": null
+          "flag_note": "Die kleine randomisierte Studie zeigte keinen Vorteil der routinemäßigen Interposition und erlaubt keine sichere Aussage für komplexe Fisteln."
         },
         "en": {
-          "vignette": "51-year-old woman with continuous urine leakage per vaginam three weeks after abdominal hysterectomy for fibroids. Cystoscopy shows a 6 mm fistula above the trigone, the ureters are unaffected and there is no history of radiotherapy.",
-          "lead_in": "How should this be managed?",
+          "vignette": "A 51-year-old woman leaks urine through the vagina after hysterectomy. A 6 mm vesicovaginal fistula persists despite continuous bladder drainage. The ureters are clear, and the tissue is well vascularised without inflammation. She has had neither radiotherapy nor a previous repair. She requests closure. The experienced team can reach the defect vaginally and close it without tension.",
+          "lead_in": "How should the team counsel her about tissue interposition during the planned vaginal repair?",
           "options": {
             "A": {
-              "text": "Transvaginal closure with tissue interposition",
-              "rationale": "Small, non-irradiated fistulas after hysterectomy are preferably repaired transvaginally. A Martius flap or other tissue between the suture lines lowers the recurrence rate."
+              "text": "Primary closure without routine flap interposition is reasonable.",
+              "rationale": "Layered closure is feasible in this accessible defect with healthy tissue. A benefit from a routine Martius flap in simple fistulas has not been established."
             },
             "B": {
-              "text": "Indwelling catheter for twelve months as sole treatment",
-              "rationale": "Very small fresh fistulas may close on drainage, but at six millimetres and three weeks' duration this cannot be expected."
+              "text": "A Martius flap is required because she has had a hysterectomy.",
+              "rationale": "The hysterectomy explains the fistula. It does not by itself imply the effects of radiation or poor blood supply."
             },
             "C": {
-              "text": "Immediate urinary diversion with an ileal conduit",
-              "rationale": "Permanent diversion is disproportionate for a closable fistula and is reserved for extensive radiation fistulas."
+              "text": "Closure requires an abdominal approach with an omental flap.",
+              "rationale": "A high defect inaccessible by the vaginal route can require an abdominal approach. The described fistula is readily accessible vaginally."
             },
             "D": {
-              "text": "Endoscopic coagulation of the tract from inside",
-              "rationale": "Coagulation applies at most to fistulas under three millimetres and has a low success rate."
+              "text": "Omitting a flap is reasonable only during a repeat repair.",
+              "rationale": "A recurrent fistula or poor tissue quality may favour interposition. Neither applies here."
             }
           },
           "explanation": {
-            "core": "Fistula repair turns on four points: size and site, previous radiotherapy, the state of surrounding tissue, and choice of approach. The basic rule is a tension-free multilayer closure with well-vascularised tissue between bladder and vagina, so that two suture lines do not lie on each other. Irradiated fistulas almost always need an interposition flap and are not repaired early.",
-            "teaching_point": "Tissue belongs between bladder and vagina, otherwise the fistula recurs."
+            "core": "Access, tissue quality and prior treatment guide planning. The EAU gives a weak recommendation for interposition in radiation-associated fistulas. A routine benefit in uncomplicated postoperative fistulas has not been established.",
+            "teaching_point": "Tissue quality guides the choice of interposition in a simple primary repair."
           },
-          "flag_note": null
+          "flag_note": "The small randomised study found no advantage for routine flap interposition and cannot settle the question in complex fistulas."
         },
         "es": {
-          "vignette": "Mujer de 51 años con pérdida continua de orina por vagina tres semanas después de una histerectomía abdominal por fibromas. La cistoscopia muestra una fístula de 6 mm por encima del trígono, los uréteres no están afectados y no hay antecedentes de radioterapia.",
-          "lead_in": "¿Cuál es la conducta más adecuada?",
+          "vignette": "Una mujer de 51 años pierde orina por la vagina tras una histerectomía. Una fístula vesicovaginal de 6 mm persiste pese al drenaje vesical continuo. Los uréteres están indemnes y el tejido bien vascularizado, sin inflamación. No ha recibido radioterapia ni se ha intentado reparar la fístula. La paciente desea el cierre. El equipo tiene experiencia y puede acceder al defecto por vía vaginal y suturarlo sin tensión.",
+          "lead_in": "¿Cómo debe informar el equipo a la paciente sobre la interposición de tejido en la reparación vaginal prevista?",
           "options": {
             "A": {
-              "text": "Cierre transvaginal con interposición de tejido.",
-              "rationale": "Las fístulas pequeñas no irradiadas después de la histerectomía se reparan preferiblemente por vía transvaginal. Un colgajo de Martius u otro tejido entre las líneas de sutura reduce la tasa de recurrencia."
+              "text": "Es razonable realizar un cierre primario sin interponer un colgajo de rutina.",
+              "rationale": "El cierre por planos es factible en este defecto accesible y con tejido sano. No se ha demostrado que un colgajo de Martius sistemático mejore los resultados en fístulas simples."
             },
             "B": {
-              "text": "Catéter permanente durante doce meses como único tratamiento.",
-              "rationale": "Las fístulas frescas muy pequeñas pueden cerrarse con el drenaje, pero con seis milímetros y tres semanas de duración esto no es de esperar."
+              "text": "Es preciso un colgajo de Martius por el antecedente de histerectomía.",
+              "rationale": "La histerectomía explica el origen de la fístula. Por sí sola no implica daño por radiación ni un aporte sanguíneo deficiente."
             },
             "C": {
-              "text": "Derivación urinaria inmediata con conducto ileal",
-              "rationale": "La derivación permanente es desproporcionada para una fístula que se puede cerrar y se reserva para fístulas extensas por radiación."
+              "text": "El cierre requiere un abordaje abdominal con colgajo de epiplón.",
+              "rationale": "Un defecto alto e inaccesible por vía vaginal puede requerir un abordaje abdominal. En este caso se accede bien por vía vaginal."
             },
             "D": {
-              "text": "Coagulación endoscópica del tracto desde el interior.",
-              "rationale": "La coagulación se aplica como máximo a fístulas de menos de tres milímetros y tiene una baja tasa de éxito."
+              "text": "Solo es razonable prescindir del colgajo en una segunda reparación.",
+              "rationale": "En una recidiva o con tejido de mala calidad puede considerarse la interposición. Aquí no se da ninguna de esas circunstancias."
             }
           },
           "explanation": {
-            "core": "La reparación de la fístula depende de cuatro puntos: tamaño y sitio, radioterapia previa, estado del tejido circundante y elección del abordaje. La regla básica es un cierre multicapa sin tensión y con tejido bien vascularizado entre la vejiga y la vagina, de modo que dos líneas de sutura no queden una encima de la otra. Las fístulas irradiadas casi siempre necesitan un colgajo de interposición y no se reparan tempranamente.",
-            "teaching_point": "El tejido se encuentra entre la vejiga y la vagina; de lo contrario, la fístula reaparece."
+            "core": "El acceso, la calidad del tejido y los tratamientos previos orientan la elección. La EAU recomienda con fuerza débil la interposición en fístulas asociadas a radiación. No se ha demostrado un beneficio sistemático en las fístulas posquirúrgicas simples.",
+            "teaching_point": "La calidad del tejido orienta el uso de la interposición en la primera reparación de una fístula simple."
           },
-          "flag_note": null
+          "flag_note": "El pequeño estudio aleatorizado no encontró una ventaja con la interposición sistemática y no permite establecer su utilidad en fístulas complejas."
         }
       },
       "translation": {
         "es": {
-          "date": "2026-09-10",
-          "method": "machine-assisted with AI editorial corrections",
+          "date": "2026-12-04",
+          "method": "Source-based editorial revision of translated item.",
+          "clinical_signoff": false
+        },
+        "en": {
+          "date": "2026-12-04",
+          "method": "Source-based editorial revision of translated item.",
           "clinical_signoff": false
         }
       }
