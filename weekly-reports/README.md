@@ -62,6 +62,9 @@ Der einzige Wartungscursor bleibt der JSON-Abschnitt `monitoring_state` in der d
 
 ## Ausgaben
 
+- 04.12.2026 · Wartung · [Español](maintenance/2026-12-04-es.md) · [English](maintenance/2026-12-04-en.md) · [Deutsch](maintenance/2026-12-04.md)
+- 04.12.2026 · Studien und Updates · [Español](research/2026-12-04-es.md) · [English](research/2026-12-04-en.md) · [Deutsch](research/2026-12-04.md)
+
 Die erste vollständige Ausgabe ist vom 17.10.2026 und holt den Freitagsbericht nach.
 
 - 17.10.2026: [Studien und Updates](research/2026-10-17.md) · [Repository-Prüfung](maintenance/2026-10-17.md)

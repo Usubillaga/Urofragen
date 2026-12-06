@@ -127,6 +127,28 @@ class Update(unittest.TestCase):
         self.assertFalse(any(t['clinical_signoff'] for t in q['translation'].values()))
         self.assertTrue(any('4.8.4' in s.get('section', '') for s in q['sources']))
 
+    def test_pirads3_biopsy_and_previous_german_approval(self):
+        question = self.qs['uro-pca-00005']
+        self.assertEqual([o['key'] for o in question['options'] if o['correct']], ['B'])
+        for language, low_density, sampling in [
+            ('de', '0,10', 'periläsional'), ('en', '0.10', 'perilesional'),
+            ('es', '0,10', 'perilesional')
+        ]:
+            with self.subTest(language=language):
+                body = question['content'][language]
+                self.assertIn(sampling, body['options']['B']['text'].lower())
+                self.assertIn(low_density, body['explanation']['core'])
+                self.assertNotRegex(body['options']['B']['text'], r'0[.,]15')
+        self.assertTrue(any(source.get('section') == '5.5.8' for source in question['sources']))
+        self.assertEqual(question['version'], 2)
+        self.assertFalse(valid_approval(question))
+        self.assertTrue(question['review']['revision']['requires_review'])
+        old = question['review']['approval_history'][-1]
+        self.assertEqual((old['question_version'], old['languages']), (1, ['de']))
+        self.assertEqual(old['content_sha256'], question['review']['imported_decisions'][-1]['content_sha256'])
+        for language in ('en', 'es'):
+            self.assertFalse(question['translation'][language]['clinical_signoff'])
+
     def test_revised_citrate_explanation_uses_male_eau_threshold(self):
         q=self.qs['uro-lit-00003']
         self.assertEqual(q['version'],3)
@@ -149,7 +171,7 @@ class Update(unittest.TestCase):
         self.assertEqual(report['added'],[]);self.assertEqual(report['replaced'],[])
         self.assertEqual(len(self.report['added']),43)
     def test_approvals(self):
-        self.assertEqual(sum(valid_approval(q) for q in self.qs.values()),51)
+        self.assertEqual(sum(valid_approval(q) for q in self.qs.values()),50)
         for item in self.report['added']:
             q=self.qs[item['id']];self.assertFalse(valid_approval(q));self.assertIsNone(q['review']['reviewer'])
         q=self.qs['uro-hod-00007'];old=self.report['replaced'][0]['previous_question']
