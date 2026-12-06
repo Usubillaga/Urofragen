@@ -1,6 +1,6 @@
 Four CME modules built in German, English and Spanish.
 
-index.html geschrieben — 2563 KB, Sprachen: de, en, es
+index.html geschrieben — 2565 KB, Sprachen: de, en, es
 281 verfuegbare Lernfragen von 291 in 17 Dateien
 241 Fragen ohne unabhaengige fachaerztliche Freigabe; Verfuegbarkeit ist keine Freigabe.
    142  Uro-Onkologie
@@ -21,10 +21,8 @@ index.html geschrieben — 2563 KB, Sprachen: de, en, es
     12  Andrologie & Reproduktion
     30  Operative Urologie
     20  Rekonstruktion & Transplantation
-Hinweis  uro-ope-00017 / uro-rek-00004: ähnliche Fragestellung (0.87); klinischen Kontext vergleichen
-1 ähnliche Fragenpaare zur manuellen Prüfung
 richtige Antwort ist die laengste Option: 72/291 (25 %)
-242 Hinweise (siehe oben)
+241 Hinweise (siehe oben)
 
 Für Lern- und Prüfmodus beide Dateien hochladen: index.html und pruefung.html
 

@@ -109,6 +109,24 @@ class Update(unittest.TestCase):
         self.assertNotEqual(fingerprint(q,['de']),shown)
         q.pop('tracing')
         self.assertNotEqual(fingerprint(q,['de']),shown)
+    def test_primary_vvf_repair_content_and_review_version(self):
+        q = self.qs['uro-rek-00004']
+        self.assertEqual(q['version'], 2)
+        self.assertEqual(q['review']['revision']['based_on_version'], 1)
+        self.assertTrue(q['review']['revision']['requires_review'])
+        self.assertFalse(valid_approval(q))
+        self.assertEqual([o['key'] for o in q['options'] if o['correct']], ['A'])
+        for language, phrase in (
+            ('de', 'ohne routinemäßige Lappeninterposition'),
+            ('en', 'without routine flap interposition'),
+            ('es', 'sin interponer un colgajo de rutina'),
+        ):
+            with self.subTest(language=language):
+                self.assertIn(phrase, q['content'][language]['options']['A']['text'])
+                self.assertTrue(q['content'][language]['flag_note'])
+        self.assertFalse(any(t['clinical_signoff'] for t in q['translation'].values()))
+        self.assertTrue(any('4.8.4' in s.get('section', '') for s in q['sources']))
+
     def test_pirads3_biopsy_and_previous_german_approval(self):
         question = self.qs['uro-pca-00005']
         self.assertEqual([o['key'] for o in question['options'] if o['correct']], ['B'])
